@@ -1,3 +1,5 @@
+# OPENCLOUD for ARM64 is now an official package :-) 
+
 # `OpenCloud Desktop Flatpaks for ARM64 and AMD64`
 
 Easy and transparent provision of flatpaks made from the official OpenCloud Desktop sources for installation on Linux Operating Systems.
